@@ -1,0 +1,665 @@
+{
+  "diabetesFoods": {
+
+    "low": {
+      "breakfast": [
+        {"name":"Ragi Idli","image":"https://www.sharmispassions.com/wp-content/uploads/2018/02/ragi-idli-recipe3.webp"},
+        {"name":"Kambu Dosa","image":"https://kj1bcdn.b-cdn.net/media/89478/millet-dosa.jpg"},
+        {"name":"Oats Upma","image":"https://tse1.mm.bing.net/th/id/OIP.LjdVEPlffNORvKlGkLbriwHaE7?pid=Api&P=0&h=180"},
+        {"name":"Moong Dal Dosa","image":"https://i.pinimg.com/originals/18/e3/4d/18e34d20a512aa3546268910edbe3554.jpg"}
+      ],
+      "avoidBreakfast":[
+        {"name":"White Bread","image":"https://bakingamoment.com/wp-content/uploads/2020/01/IMG_7176-white-bread-recipe.jpg"},
+        {"name":"Jam Bread","image":"https://tse1.mm.bing.net/th/id/OIP.pl3rOmnk9HxNt7zueuwYCQHaE7?pid=Api&P=0&h=180"},
+        {"name":"Sweet Pancake","image":"https://heavenlyhomecooking.com/wp-content/uploads/2022/06/Sweet-Cream-Pancakes-Recipe-Featured.jpg"},
+        {"name":"Sugary Cornflakes","image":"https://static.vecteezy.com/system/resources/previews/055/674/342/large_2x/bowl-overflowing-with-sugary-corn-flakes-for-breakfast-photo.jpg"}
+      ],
+
+      "lunch":[
+        {"name":"Brown Rice Meals","image":"https://tse2.mm.bing.net/th/id/OIP.Ry36nbQfjnMh9f7GQZ_OZQHaE8?pid=Api&P=0&h=180"},
+        {"name":"Keerai Sambar Meals","image":"https://www.vidhyashomecooking.com/wp-content/uploads/2023/02/MethiSambar-1024x1536.jpg"},
+        {"name":"Grilled Fish","image":"https://www.saveur.com/uploads/2019/09/26/16-220816-PAMU-PESCADO_EMBARAZADO-018-scaled.jpg?auto=webp"},
+        {"name":"Chicken Curry","image":"https://www.funfoodfrolic.com/wp-content/uploads/2020/09/Chicken-Curry-2.jpg"}
+      ],
+      "avoidLunch":[
+        {"name":"Chicken Biryani","image":"https://www.cubesnjuliennes.com/wp-content/uploads/2020/07/Chicken-Biryani-Recipe.jpg"},
+        {"name":"Fried Chicken","image":"https://dirtydishesmessykisses.com/wp-content/uploads/2024/11/chicken-fried-chicken-recipe-1732187525.jpg"},
+        {"name":"Fast Food Meals","image":"https://tse1.mm.bing.net/th/id/OIP.WuBSGevgpau1QSBiptGElQHaE7?pid=Api&P=0&h=180"},
+        {"name":"Large White Rice","image":"https://thestayathomechef.com/wp-content/uploads/2023/06/Fluffiest-White-Rice-4.jpg"}
+      ],
+
+      "eveningSnacks":[
+        {"name":"Roasted Peanuts","image":"https://5.imimg.com/data5/SELLER/Default/2024/5/419187128/VQ/VQ/UJ/21708669/roasted-peanut-1000x1000.png"},
+        {"name":"Boiled Channa","image":"https://tse3.mm.bing.net/th/id/OIP.YFZ0rQLmIsw7a9jJeNofsAHaEK?pid=Api&P=0&h=180"},
+        {"name":"Almonds","image":"https://www.aahaarexpert.com/wp-content/uploads/2018/01/almond-1024x1024.jpg"},
+        {"name":"Sprouts Salad","image":"https://tse4.mm.bing.net/th/id/OIP.cEnyWB-1qSWAvsu6JH17CwHaIg?pid=Api&P=0&h=180"}
+      ],
+      "avoidEveningSnacks":[
+        {"name":"Potato Chips","image":"https://tse2.mm.bing.net/th/id/OIP.sMUgf9zGU21EdVBBh_o73AHaEK?pid=Api&P=0&h=180"},
+        {"name":"Cream Biscuits","image":"https://tse3.mm.bing.net/th/id/OIP.UlOelEy-Q8pROJ7bs4Z1IwHaE7?pid=Api&P=0&h=180"},
+        {"name":"Chocolate","image":"https://tse1.mm.bing.net/th/id/OIP.Wrldlmv8bRGOrFXGbzk3wgHaEK?pid=Api&P=0&h=180"},
+        {"name":"Soft Drinks","image":"https://thumbs.dreamstime.com/z/poznan-poland-apr-bottles-global-soft-drink-brands-including-products-coca-cola-company-pepsico-bottles-global-soft-114614636.jpg"}
+      ],
+
+      "dinner":[
+        {"name":"Ragi Dosa","image":"https://tse3.mm.bing.net/th/id/OIP.r3WHz-DonAZE6_qNKkA5eAHaHa?pid=Api&P=0&h=180"},
+        {"name":"Vegetable Uttapam","image":"https://tse3.mm.bing.net/th/id/OIP.ZeDGdHb3LWKcOkMpfqjA9AHaEK?pid=Api&P=0&h=180"},
+        {"name":"Egg Dosa","image":"https://images.timesnownews.com/thumb/msid-115260239,thumbsize-1655762,width-1280,height-720,resizemode-75/115260239.jpg"},
+        {"name":"Wheat Chapathi","image":"https://tse2.mm.bing.net/th/id/OIP.611wYSO9WnswlfpJuOATfgHaE7?pid=Api&P=0&h=180"}
+      ],
+      "avoidDinner":[
+        {"name":"Parotta","image":"https://paattiskitchen.com/wp-content/uploads/2022/12/kmc_20221227_200339.jpg"},
+        {"name":"Fried Rice","image":"https://sweetandsavorymeals.com/wp-content/uploads/2020/04/egg-fried-rice-recipe-facebook.jpg"},
+        {"name":"Pizza","image":"https://tse3.mm.bing.net/th/id/OIP.T03aJagv5g4JwoG0Di4gFwHaEb?pid=Api&P=0&h=180"},
+        {"name":"Burger","image":"https://tse2.mm.bing.net/th/id/OIP.-MTe_1gEXujVyh3gbh55eQHaFW?pid=Api&P=0&h=180"}
+      ]
+    },
+
+
+    "normal": {
+      "breakfast":[
+        {"name":"Idli","image":"https://img.freepik.com/premium-photo/delicious-indian-dish-idli-idly-with-sambar-coconut-chutney-green-chutney_1263326-14381.jpg?w=2000"},
+        {"name":"Vegetable Upma","image":"https://tastedrecipes.com/wp-content/uploads/2021/02/Veg-Upma-2.jpg"},
+        {"name":"Adai Dosa","image":"https://i.ytimg.com/vi/hSMVsFG0Lok/maxresdefault.jpg"},
+        {"name":"Egg Omelette Dosa","image":"https://tse2.mm.bing.net/th/id/OIP.nGl0kXXeZXi4pSEyb20zXQHaDN?pid=Api&P=0&h=180"}
+      ],
+      "avoidBreakfast":[
+        {"name":"Sweet Bun","image":"https://1.bp.blogspot.com/-bvzgPieZU3w/XuFW9Y94HAI/AAAAAAAAQ4k/VcLqUtI0aeMsiGOipdDdCTAunMkRp2qcQCNcBGAsYHQ/s1600/Bakery%2BBun.JPG"},
+        {"name":"Cake","image":"https://joyfoodsunshine.com/wp-content/uploads/2020/08/best-chocolate-cake-recipe-from-scratch-8.jpg"},
+        {"name":"Donut","image":"https://tse2.mm.bing.net/th/id/OIP.t049udynJHm_HIMjrz9V2gHaE8?pid=Api&P=0&h=180"},
+        {"name":"Sugar Tea","image":"https://recipes.net/wp-content/uploads/2024/01/how-to-drink-tea-with-sugar-cube-1705828725.jpg"}
+      ],
+
+      "lunch":[
+        {"name":"Red Rice Meals","image":"https://blackpeoplesrecipes.com/wp-content/uploads/2023/09/IMG_2909-1365x2048.jpg"},
+        {"name":"Vegetable Sambar Meals","image":"https://media.istockphoto.com/id/2164565865/photo/a-south-indian-thali-or-meal-consists-of-steamed-rice-sambar-rasam-vegetable-curries-avial.jpg?s=1024x1024&w=is&k=20&c=1VfNopDf5zK1lJFPDG3ngYSHkW5HLHPOQDsD7wCoboI="},
+        {"name":"Fish Curry","image":"https://www.thedeliciouscrescent.com/wp-content/uploads/2023/07/Fish-Curry-4.jpg"},
+        {"name":"Chicken Pepper Fry","image":"https://vismaifood.com/storage/app/uploads/public/01d/e0a/424/thumb__700_0_0_0_auto.jpg"}
+      ],
+      "avoidLunch":[
+        {"name":"Mutton Biryani","image":"https://mapupa.com/wp-content/uploads/2023/04/Mutton-Biryani.jpg"},
+        {"name":"Paneer Butter Masala","image":"https://www.cookwithmanali.com/wp-content/uploads/2019/05/Paneer-Butter-Masala-Recipe.jpg"},
+        {"name":"Noodles","image":"https://lindseyeatsla.com/wp-content/uploads/2021/11/LindseyEats_Spicy_Garlic_Noodles-3.jpg"},
+        {"name":"Burger Meal","image":"https://tse1.mm.bing.net/th/id/OIP.3u39XeO6ALojRLFbjuGBJgHaE7?pid=Api&P=0&h=180"}
+      ],
+
+      "eveningSnacks":[
+        {"name":"Peanut Sundal","image":"https://i.ytimg.com/vi/R-53kMFUUPE/maxresdefault.jpg"},
+        {"name":"Corn Salad","image":"https://tse3.mm.bing.net/th/id/OIP.Q8zyF4WaOtFLqcyRyci3SAHaE8?pid=Api&P=0&h=180"},
+        {"name":"Walnuts","image":"https://tse1.mm.bing.net/th/id/OIP.XXIeXoGROtvadeDJmTNm2QHaHa?pid=Api&P=0&h=180"},
+        {"name":"Boiled Egg","image":"https://static.vecteezy.com/system/resources/previews/005/668/023/non_2x/eggs-menu-food-boiled-eggs-in-a-white-plate-decorated-with-leaves-green-coriander-cut-in-half-egg-yolks-for-cooking-healthy-eating-eggs-breakfast-free-photo.JPG"}
+      ],
+      "avoidEveningSnacks":[
+        {"name":"Ice Cream","image":"https://tse3.mm.bing.net/th/id/OIP.g-E9LqaAudN-JrMsAxHs0gHaHa?pid=Api&P=0&h=180"},
+        {"name":"Milk Chocolate","image":"https://turmericmecrazy.com/wp-content/uploads/2023/04/milk-chocolate-vegan.jpg"},
+        {"name":"Sweet Biscuits","image":"https://c8.alamy.com/comp/R59G0P/various-sweet-biscuits-R59G0P.jpg"},
+        {"name":"Soda","image":"https://www.tastingtable.com/img/gallery/15-popular-orange-sodas-ranked-worst-to-best/intro-1677622868.jpg"}
+      ],
+
+      "dinner":[
+        {"name":"Wheat Dosa","image":"https://tse2.mm.bing.net/th/id/OIP.II0IC-Erkz2Fh3nQi0qUmwHaKK?pid=Api&P=0&h=180"},
+        {"name":"Vegetable Chapathi","image":"https://recipes.timesofindia.com/thumb/59787396.cms?imgsize=456117&width=800&height=800"},
+        {"name":"Egg Roll","image":"https://kitchenfunwithmy3sons.com/wp-content/uploads/2023/06/egg-rolls-feature.jpg"},
+        {"name":"Idiyappam","image":"https://tse4.mm.bing.net/th/id/OIP.eFiL5sKHe_fTX1AscERCvwHaFh?pid=Api&P=0&h=180"}
+      ],
+      "avoidDinner":[
+        {"name":"Parotta","image":"https://tse2.mm.bing.net/th/id/OIP.LKVl642NaCrtZYzd0Qy0WQHaEK?pid=Api&P=0&h=180"},
+        {"name":"Pizza","image":"https://static.vecteezy.com/system/resources/previews/022/994/042/non_2x/the-pepperoni-pizza-and-a-piece-of-streched-cheese-pizza-with-ai-generated-free-photo.jpg"},
+        {"name":"Fried Rice","image":"https://sweetandsavorymeals.com/wp-content/uploads/2020/04/egg-fried-rice-recipe-facebook.jpg"},
+        {"name":"Burger","image":"https://tse3.mm.bing.net/th/id/OIP.y5CYrhnDFf6FbzCw7pCVWgHaE8?pid=Api&P=0&h=180"}
+      ]
+    },
+
+
+    "high": {
+      "breakfast":[
+        {"name":"Fenugreek Water","image":"https://static.toiimg.com/photo/msid-75442029/75442029.jpg"},
+        {"name":"Bitter Gourd Juice","image":"https://tse4.mm.bing.net/th/id/OIP.dleED1u0EsgrFZrnPpYymgHaFA?pid=Api&P=0&h=180"},
+        {"name":"Ragi Kanji","image":"https://tse3.mm.bing.net/th/id/OIP.n5aAYcNEebJI4w3hD10h6wHaFk?pid=Api&P=0&h=180"},
+        {"name":"Oats Porridge","image":"https://i.ytimg.com/vi/3dyy1SyKwCE/maxresdefault.jpg"}
+      ],
+      "avoidBreakfast":[
+        {"name":"Sweet Tea","image":"https://tse2.mm.bing.net/th/id/OIP._afe4L2z5X3YOtxhs5Sv6QHaHa?pid=Api&P=0&h=180"},
+        {"name":"Chocolate Spread Bread","image":"https://tse2.mm.bing.net/th/id/OIP.2sga8EE5na2ZBDVxfW1MFAHaE8?pid=Api&P=0&h=180"},
+        {"name":"Cake","image":"https://sp.yimg.com/ib/th?id=OPAC.epjLh%2f4kc7OAtw474C474&o=5&pid=21.1&w=160&h=105"},
+        {"name":"Donut","image":"https://tse2.mm.bing.net/th/id/OIP.T9BmwiwwdTSvP-lxdUR50QHaE8?pid=Api&P=0&h=180"}
+      ],
+
+      "lunch":[
+        {"name":"Vegetable Soup","image":"https://itsallgoodvegan.com/wp-content/uploads/2020/10/IMG_7091.jpg"},
+        {"name":"Grilled Chicken Salad","image":"https://iowagirleats.com/wp-content/uploads/2020/06/Grilled-Chicken-Summer-Salad-iowagirleats-02_srgb.jpg"},
+        {"name":"Fish Soup","image":"https://tse4.mm.bing.net/th/id/OIP.vk8xfvx-5JnXfoqub_Gt4AHaJ1?pid=Api&P=0&h=180"},
+        {"name":"Dal Soup","image":"https://tse2.mm.bing.net/th/id/OIP.cPoJUhtPKWnJsC1THgpgvgHaEJ?pid=Api&P=0&h=180"}
+      ],
+      "avoidLunch":[
+        {"name":"Biryani","image":"https://tse3.mm.bing.net/th/id/OIP.4mTEt_JDm5535mhGj5W5iQHaFj?pid=Api&P=0&h=180"},
+        {"name":"Butter Chicken","image":"https://www.livingsmartandhealthy.com/wp-content/uploads/2023/06/paneer-butter-masala-recipe.jpg"},
+        {"name":"Fried Fish","image":"https://tse4.mm.bing.net/th/id/OIP.Kn4wigV0swo8pDzYeMDAvwHaFH?pid=Api&P=0&h=180"},
+        {"name":"Fast Food Combo","image":"https://tse3.mm.bing.net/th/id/OIP.UYZsDZcbP96pBOozoKS7XAHaEJ?pid=Api&P=0&h=180"}
+      ],
+
+      "eveningSnacks":[
+        {"name":"Buttermilk","image":"https://tse3.mm.bing.net/th/id/OIP.FAdJUPyYkOSrgYK8Ys1Z0gHaE6?pid=Api&P=0&h=180"},
+        {"name":"Cucumber Salad","image":"https://cdn.loveandlemons.com/wp-content/uploads/2023/05/cucumber-salad.jpg"},
+        {"name":"Roasted Channa","image":"https://images.healthshots.com/healthshots/en/uploads/2022/09/19165004/roasted-chana.jpg"},
+        {"name":"Green Tea","image":"https://www.livingstylebits.com/wp-content/uploads/2017/01/Benefits-about-Green-Teaa.jpg"}
+      ],
+      "avoidEveningSnacks":[
+       {"name":"Ice Cream","image":"https://tse3.mm.bing.net/th/id/OIP.g-E9LqaAudN-JrMsAxHs0gHaHa?pid=Api&P=0&h=180"},
+        {"name":"Milk Chocolate","image":"https://turmericmecrazy.com/wp-content/uploads/2023/04/milk-chocolate-vegan.jpg"},
+        {"name":"Sweet Biscuits","image":"https://c8.alamy.com/comp/R59G0P/various-sweet-biscuits-R59G0P.jpg"},
+        {"name":"Soda","image":"https://www.tastingtable.com/img/gallery/15-popular-orange-sodas-ranked-worst-to-best/intro-1677622868.jpg"}
+      ],
+
+      "dinner":[
+        {"name":"Vegetable Dosa","image":"https://theblondcook.com/wp-content/uploads/2023/01/easy-crock-pot-vegetable-soup-2-5.jpg"},
+        {"name":"Ragi Roti","image":"https://vaya.in/recipes/wp-content/uploads/2018/03/Ragi-roti.jpg"},
+        {"name":"chappathi","image":"https://www.krumpli.co.uk/wp-content/uploads/2023/05/Homemade-Indian-Chapati-05-900x1200.jpg"},
+        {"name":"Vegetable Idli","image":"https://tse3.mm.bing.net/th/id/OIP.ERoIuLxjwtM1ask7eyf4OwHaEO?pid=Api&P=0&h=180"}
+      ],
+      "avoidDinner":[
+        {"name":"Parotta","image":"https://tse3.mm.bing.net/th/id/OIP.CsSVj4Itn9PPHCl4RBpr3gHaE8?pid=Api&P=0&h=180"},
+        {"name":"Pizza","image":"https://static.vecteezy.com/system/resources/previews/022/994/042/non_2x/the-pepperoni-pizza-and-a-piece-of-streched-cheese-pizza-with-ai-generated-free-photo.jpg"},
+        {"name":"Burger","image":"https://www.thecookierookie.com/wp-content/uploads/2023/04/featured-stovetop-burgers-recipe.jpg"},
+        {"name":"Fried Rice","image":"https://stretchrecipes.com/wp-content/uploads/2025/01/16.-Indian-Egg-Fried-Rice.jpg"}
+      ]
+    }
+
+  },
+  "bpFoods": {
+
+    "low": {
+      "breakfast": [
+        {"name":"Oats Idli","image":"https://1.bp.blogspot.com/-MTkeKNj5GWs/V07k--E28CI/AAAAAAAARD0/1BPnGE45tOkxYzNPssCm29_SImB_99LjQCLcB/s1600/rsz_oats15.jpg"},
+        {"name":"Vegetable Upma","image":"https://tastedrecipes.com/wp-content/uploads/2021/02/Veg-Upma-2.jpg"},
+        {"name":"Ragi Dosa","image":"https://tse3.mm.bing.net/th/id/OIP.r3WHz-DonAZE6_qNKkA5eAHaHa?pid=Api&P=0&h=180"},
+        {"name":"Wheat Idiyappam","image":"https://i0.wp.com/www.yummytummyaarthi.com/wp-content/uploads/2014/08/1-22.jpg?fit=768%2C512&ssl=1"}
+      ],
+      "avoidBreakfast":[
+        {"name":"Salted Bread Butter","image":"https://tse1.mm.bing.net/th/id/OIP.AWrxxYN0XOm2VmwbB_YkpwHaEK?pid=Api&P=0&h=180"},
+        {"name":"Instant Noodles","image":"https://tse1.mm.bing.net/th/id/OIP.asLknnl1doZx4fOz-ksjdAHaHa?pid=Api&P=0&h=180"},
+        {"name":"Processed Sausage","image":"https://tse1.mm.bing.net/th/id/OIP.GDB0CB5gXTjaaqUu5Bj3kwHaEK?pid=Api&P=0&h=180"},
+        {"name":"Salted Biscuits","image":"https://i.ytimg.com/vi/liElBL2Agwg/maxresdefault.jpg"}
+      ],
+
+      "lunch":[
+        {"name":"Brown Rice with Vegetable Curry","image":"https://tse1.mm.bing.net/th/id/OIP.EuRYVE_MPY_fDBW6eRsmlwHaEa?pid=Api&P=0&h=180"},
+        {"name":"Keerai Sambar Meals","image":"https://www.vidhyashomecooking.com/wp-content/uploads/2023/02/MethiSambar-1024x1536.jpg"},
+        {"name":"Grilled Fish","image":"https://www.saveur.com/uploads/2019/09/26/16-220816-PAMU-PESCADO_EMBARAZADO-018-scaled.jpg?auto=webp"},
+        {"name":"Boiled Chicken Curry","image":"https://tse1.mm.bing.net/th/id/OIP.o55083A4ZrC4UTVn1Q2qvgHaE7?pid=Api&P=0&h=180"}
+      ],
+      "avoidLunch":[
+        {"name":"Pickle Rice","image":"https://tse2.mm.bing.net/th/id/OIP.QUmYIiWe77MBjWaFoZk5qQHaE7?pid=Api&P=0&h=180"},
+        {"name":"Mutton Biryani","image":"https://tse4.mm.bing.net/th/id/OIP.qTzBIim8Nyc4KQofktP11AHaE8?pid=Api&P=0&h=180"},
+        {"name":"Salted Fried Fish","image":"https://thumbs.dreamstime.com/z/fried-fresh-fish-lemon-20527383.jpg"},
+        {"name":"Fast Food Meal","image":"https://img.freepik.com/premium-photo/fast-food-combo-meal_729149-3341.jpg"}
+      ],
+
+      "eveningSnacks":[
+        {"name":"Banana","image":"https://tse4.mm.bing.net/th/id/OIP.u5IIAtpHGE2kW2kjb3owmAHaE8?pid=Api&P=0&h=180"},
+        {"name":"Roasted Peanuts","image":"https://tse4.mm.bing.net/th/id/OIP.9nYIgIQDR7GDTwgy1vst-QHaHa?pid=Api&P=0&h=180"},
+        {"name":"Sprouts Salad","image":"https://tse4.mm.bing.net/th/id/OIP.cEnyWB-1qSWAvsu6JH17CwHaIg?pid=Api&P=0&h=180"},
+        {"name":"Buttermilk","image":"https://tse3.mm.bing.net/th/id/OIP.FAdJUPyYkOSrgYK8Ys1Z0gHaE6?pid=Api&P=0&h=180"}
+      ],
+      "avoidEveningSnacks":[
+        {"name":"Potato Chips","image":"https://tse4.mm.bing.net/th/id/OIP.Rn9rGSWOPb8DUMvNV44-wwHaDt?pid=Api&P=0&h=180"},
+        {"name":"Salted Popcorn","image":"https://tse4.mm.bing.net/th/id/OIP.bZpDmZSPzaSsWkSXv_aGKwHaFc?pid=Api&P=0&h=180"},
+        {"name":"Packaged Snacks","image":"https://i.etsystatic.com/31286547/r/il/49cc36/3884786653/il_fullxfull.3884786653_ghws.jpg"},
+        {"name":"Soft Drink","image":"https://tse2.mm.bing.net/th/id/OIP.m407uzBglOolPPMZ_xyVQAHaE8?pid=Api&P=0&h=180"}
+      ],
+
+      "dinner":[
+        {"name":"Vegetable Dosa","image":"https://theblondcook.com/wp-content/uploads/2023/01/easy-crock-pot-vegetable-soup-2-5.jpg"},
+        {"name":"Ragi Roti","image":"https://vaya.in/recipes/wp-content/uploads/2018/03/Ragi-roti.jpg"},
+        {"name":"chappathi","image":"https://www.krumpli.co.uk/wp-content/uploads/2023/05/Homemade-Indian-Chapati-05-900x1200.jpg"},
+        {"name":"Vegetable Idli","image":"https://tse3.mm.bing.net/th/id/OIP.ERoIuLxjwtM1ask7eyf4OwHaEO?pid=Api&P=0&h=180"}
+      ],
+      "avoidDinner":[
+        {"name":"Parotta","image":"https://tse3.mm.bing.net/th/id/OIP.CsSVj4Itn9PPHCl4RBpr3gHaE8?pid=Api&P=0&h=180"},
+        {"name":"Pizza","image":"https://static.vecteezy.com/system/resources/previews/022/994/042/non_2x/the-pepperoni-pizza-and-a-piece-of-streched-cheese-pizza-with-ai-generated-free-photo.jpg"},
+        {"name":"Burger","image":"https://www.thecookierookie.com/wp-content/uploads/2023/04/featured-stovetop-burgers-recipe.jpg"},
+        {"name":"Fried Rice","image":"https://stretchrecipes.com/wp-content/uploads/2025/01/16.-Indian-Egg-Fried-Rice.jpg"}
+      ]
+    },
+
+    "normal": {
+      "breakfast":[
+        {"name":"Idli","image":"https://external-preview.redd.it/zqgR9NlpOIHy-aYMb8RuveGCwib-27V0iea1TUS7Mhg.jpg?auto=webp&s=582de344af39e51b308ff767aa136b25d3cdd1e3"},
+        {"name":"Vegetable Rava Upma","image":"https://tse4.mm.bing.net/th/id/OIP.n5QHyai2YEEuQJmLGVbfMAHaEK?pid=Api&P=0&h=180"},
+        {"name":"Ragi Dosa","image":"https://tse4.mm.bing.net/th/id/OIP.aCuLuOEvQ0edmKNkXUmgtQHaHa?pid=Api&P=0&h=180"},
+        {"name":"Egg Dosa","image":"https://tse4.mm.bing.net/th/id/OIP.1ZbVxXsOBDKmHtsy9FgUYgHaEK?pid=Api&P=0&h=180"}
+      ],
+      "avoidBreakfast":[
+        {"name":"Salted Butter Toast","image":"https://tse4.mm.bing.net/th/id/OIP.UQ3CQHg_y9PhOuLGQWkCmQHaEK?pid=Api&P=0&h=180"},
+        {"name":"Instant Noodles","image":"https://tse1.mm.bing.net/th/id/OIP.asLknnl1doZx4fOz-ksjdAHaHa?pid=Api&P=0&h=180"},
+        {"name":"Processed Meat","image":"https://tse1.mm.bing.net/th/id/OIP.xFICD2e6MBoCvwwYD2D-ygHaF7?pid=Api&P=0&h=180"},
+        {"name":"Salt Crackers","image":"https://tse3.mm.bing.net/th/id/OIP.z2w7QDDWnjEuHgONa8J9XwHaEK?pid=Api&P=0&h=180"}
+      ],
+
+      "lunch":[
+        {"name":"Red Rice Meals","image":"https://www.urbanorganic.com/wp-content/uploads/media/02/62407985-mexican-red-rice-recipe-urbanorganic.jpg"},
+        {"name":"Vegetable Sambar","image":"https://tse2.mm.bing.net/th/id/OIP.grUcZkl2fOI6PofkbErZBgHaE7?pid=Api&P=0&h=180"},
+        {"name":"Fish Curry","image":"https://tse2.mm.bing.net/th/id/OIP.Y-OWIhDJk5FmLnbSPKpYqgHaE8?pid=Api&P=0&h=180"},
+        {"name":"Chicken Pepper Fry","image":"https://tse4.mm.bing.net/th/id/OIP.JL0yRKQs2NowXHE7m3TMbQHaEK?pid=Api&P=0&h=180"}
+      ],
+      "avoidLunch":[
+        {"name":"Pickle Meals","image":"https://images.saymedia-content.com/.image/t_share/MTczOTc3OTAxMDY5MjQ4Mzc5/andhra-mango-pickle-recipe-in-hindi-avakaya-pachadi-mango-pickle-recipe-south-indian-style.jpg"},
+        {"name":"Biryani","image":"https://tse2.mm.bing.net/th/id/OIP.0csI89pXHQSxumqiZz_tIwHaE8?pid=Api&P=0&h=180"},
+        {"name":"Salted Fried Fish","image":"https://i.pinimg.com/originals/74/09/4a/74094a0ac09d48ad698389cefe668db3.jpg"},
+        {"name":"Fast Food Combo","image":"https://tse3.mm.bing.net/th/id/OIP.UYZsDZcbP96pBOozoKS7XAHaEJ?pid=Api&P=0&h=180"}
+      ],
+
+      "eveningSnacks":[
+        {"name":"Apple","image":"https://cdn.pixabay.com/photo/2025/02/07/14/22/apples-9390176_1280.jpg "},
+        {"name":"Walnuts","image":"https://tse4.mm.bing.net/th/id/OIP.qdgdwew5FYNKgaP_4EbKEgHaE8?pid=Api&P=0&h=180"},
+        {"name":"Roasted Channa","image":"https://tse2.mm.bing.net/th/id/OIP.pyu-7PaLDOSzQsZSTrQE_QHaFj?pid=Api&P=0&h=180"},
+        {"name":"Green Tea","image":"https://tse1.mm.bing.net/th/id/OIP.cpPzy88fMBgjzq0o2QDm4QHaE9?pid=Api&P=0&h=180"}
+      ],
+      "avoidEveningSnacks":[
+        {"name":"Potato Chips","image":"https://tse2.mm.bing.net/th/id/OIP.OkbdUbFG-2uX7vNeaKa0mQHaE8?pid=Api&P=0&h=180"},
+        {"name":"Salt Popcorn","image":"https://i.ytimg.com/vi/DDKR4lVzmU0/maxresdefault.jpg"},
+        {"name":"Chocolate","image":"https://tse3.mm.bing.net/th/id/OIP._-MHGCOiikjjNY_NjDE2agHaHa?pid=Api&P=0&h=180"},
+        {"name":"Soda","image":"https://tse3.mm.bing.net/th/id/OIP.lOrzmyST6kx8VK9LWcia1wHaEK?pid=Api&P=0&h=180 "}
+      ],
+
+      "dinner":[
+        {"name":"Vegetable Chapathi","image":"https://www.indianhealthyrecipes.com/wp-content/uploads/2019/10/veg-roll-frankie-500x375.jpg"},
+        {"name":"Ragi Roti","image":"https://tse4.mm.bing.net/th/id/OIP.kkYULz8yznFhgbsvGT2DTQHaE8?pid=Api&P=0&h=180"},
+        {"name":"Egg Omelette","image":"https://tse2.mm.bing.net/th/id/OIP.3HCqHO77WbgjW4wuJdrKKgHaEK?pid=Api&P=0&h=180"},
+        {"name":"Vegetable Idiyappam","image":"https://tse1.mm.bing.net/th/id/OIP.2sPBg9yIPfScNWqHFK0gQgHaEK?pid=Api&P=0&h=180"}
+      ],
+      "avoidDinner":[
+        {"name":"Parotta","image":"https://tse4.mm.bing.net/th/id/OIP.gQ1nTCYUSSf7AtrnUoztcAHaFj?pid=Api&P=0&h=180"},
+        {"name":"Pizza","image":"https://tse3.mm.bing.net/th/id/OIP.T03aJagv5g4JwoG0Di4gFwHaEb?pid=Api&P=0&h=180"},
+        {"name":"Burger","image":"https://tse2.mm.bing.net/th/id/OIP.1gT04fpAZekXhTCAbXQrzwHaHa?pid=Api&P=0&h=180"},
+        {"name":"Fried Rice","image":"https://tse3.mm.bing.net/th/id/OIP.fV68xzkH66ZxND2SA2N2xwHaHa?pid=Api&P=0&h=180"}
+      ]
+    },
+
+    "high": {
+      "breakfast":[
+        {"name":"Oats Porridge","image":"https://tse1.mm.bing.net/th/id/OIP.RpR1i257GkN811i4F1kstQHaEK?pid=Api&P=0&h=180"},
+        {"name":"Fruit Salad","image":"https://tse4.mm.bing.net/th/id/OIP.kq4MxCqN4peY8KzUu4AmdgHaE8?pid=Api&P=0&h=180"},
+        {"name":"Ragi Kanji","image":"https://tse1.mm.bing.net/th/id/OIP.zszcYsd4ISYsQXiP1ilF9QHaE8?pid=Api&P=0&h=180"},
+        {"name":"Vegetable Idli","image":"https://hungryforever.net/wp-content/uploads/2016/11/Featured-image-vegetable-idli.jpg"}
+      ],
+      "avoidBreakfast":[
+        {"name":"Salted Bread","image":"https://tse4.mm.bing.net/th/id/OIP.2Oh-gJ7PnvEQZVvVQw7pFQHaEK?pid=Api&P=0&h=180"},
+        {"name":"Instant Noodles","image":"https://www.thedailymeal.com/img/gallery/the-ultimate-guide-to-instant-ramen/l-intro-1669032007.jpg"},
+        {"name":"Processed Meat","image":"https://arctictransportation.us/wp-content/uploads/2024/07/Processed-Meats-Transportation.jpg"},
+        {"name":"Salt Crackers","image":"https://tse3.mm.bing.net/th/id/OIP.z2w7QDDWnjEuHgONa8J9XwHaEK?pid=Api&P=0&h=180"}
+      ],
+
+      "lunch":[
+        {"name":"Vegetable Soup","image":"https://tse1.mm.bing.net/th/id/OIP.WWrXjW_5Q8sCWewPEiF9QwHaHa?pid=Api&P=0&h=180"},
+        {"name":"Grilled Chicken Salad","image":"https://tse4.mm.bing.net/th/id/OIP.z7PlrPyEQ1x8Dw7VuNDhDgHaHa?pid=Api&P=0&h=180"},
+        {"name":"Steamed Fish","image":"https://tse1.mm.bing.net/th/id/OIP.xirelQrWhdfksA1tcAZVKAHaHa?pid=Api&P=0&h=180"},
+        {"name":"Dal Soup","image":"https://tse4.mm.bing.net/th/id/OIP.q0PD2-uBTYFh3CMZIqCz-wHaFR?pid=Api&P=0&h=180"}
+      ],
+      "avoidLunch":[
+        {"name":"Biryani","image":"https://www.apnachef.com/wp-content/uploads/2023/12/chicken-biryani-50-people-wide.jpg"},
+        {"name":"Pickle Meals","image":"https://images.saymedia-content.com/.image/t_share/MTczOTc3OTAxMDY5MjQ4Mzc5/andhra-mango-pickle-recipe-in-hindi-avakaya-pachadi-mango-pickle-recipe-south-indian-style.jpg"},
+        {"name":"Fried Chicken","image":"https://tse4.mm.bing.net/th/id/OIP.5-r6faWy8VDKEX_1aXxsAgHaFA?pid=Api&P=0&h=180"},
+        {"name":"Fast Food Meal","image":"https://tse1.mm.bing.net/th/id/OIP.WuBSGevgpau1QSBiptGElQHaE7?pid=Api&P=0&h=180"}
+      ],
+
+      "eveningSnacks":[
+        {"name":"Cucumber Salad","image":"https://tse4.mm.bing.net/th/id/OIP.2qdokbHCjVeTI0t2KzgL0wHaE8?pid=Api&P=0&h=180"},
+        {"name":"Green Tea","image":"https://tse4.mm.bing.net/th/id/OIP.pGY93E2WTgIR9d4aUbEdXwHaE8?pid=Api&P=0&h=180"},
+        {"name":"Roasted Channa","image":"https://images.healthshots.com/healthshots/en/uploads/2022/09/19165004/roasted-chana.jpg"},
+        {"name":"Buttermilk","image":"https://tse4.mm.bing.net/th/id/OIP.SO-52yDXGYfGPMUT5VDXNgHaEK?pid=Api&P=0&h=180"}
+      ],
+      "avoidEveningSnacks":[
+        {"name":"Chips","image":"https://tse1.mm.bing.net/th/id/OIP.BfZR4d_gGUrw9vuaqeufQAHaEK?pid=Api&P=0&h=180"},
+        {"name":"Salt Popcorn","image":"https://tse4.mm.bing.net/th/id/OIP.DE6v2e_eVNOClxJoRD_DxAHaE8?pid=Api&P=0&h=180"},
+        {"name":"Chocolate","image":"https://tse3.mm.bing.net/th/id/OIP._-MHGCOiikjjNY_NjDE2agHaHa?pid=Api&P=0&h=180"},
+        {"name":"Soft Drink","image":"https://tse2.mm.bing.net/th/id/OIP.YiiK7RUieXPxvy0kyCczFQHaEW?pid=Api&P=0&h=180"}
+      ],
+
+      "dinner":[
+        {"name":"Vegetable Dosa","image":"https://tse1.mm.bing.net/th/id/OIP.tlOMka8C5A7eYsHO6W-rcQHaE8?pid=Api&P=0&h=180"},
+        {"name":"Ragi Roti","image":"https://vaya.in/recipes/wp-content/uploads/2018/03/Ragi-roti.jpg"},
+        {"name":"Vegetable Idli","image":"https://hungryforever.net/wp-content/uploads/2016/11/Featured-image-vegetable-idli.jpg"},
+        {"name":"Egg Omelette","image":"https://i.ytimg.com/vi/3ViwfGCDzRQ/maxresdefault.jpg"}
+      ],
+     "avoidDinner":[
+        {"name":"Parotta","image":"https://tse4.mm.bing.net/th/id/OIP.gQ1nTCYUSSf7AtrnUoztcAHaFj?pid=Api&P=0&h=180"},
+        {"name":"Pizza","image":"https://tse3.mm.bing.net/th/id/OIP.T03aJagv5g4JwoG0Di4gFwHaEb?pid=Api&P=0&h=180"},
+        {"name":"Burger","image":"https://tse2.mm.bing.net/th/id/OIP.1gT04fpAZekXhTCAbXQrzwHaHa?pid=Api&P=0&h=180"},
+        {"name":"Fried Rice","image":"https://tse3.mm.bing.net/th/id/OIP.fV68xzkH66ZxND2SA2N2xwHaHa?pid=Api&P=0&h=180"}
+      ]
+    }
+
+  },
+  "kidneyFoods": {
+  "stage1": {
+    "breakfast":[
+      {"name":"Idli","image":"https://c8.alamy.com/comp/2F1J578/idly-or-idli-south-indian-main-breakfast-item-which-is-beautifully-arranged-in-aaqua-colour-plates-with-a-small-bowl-of-sambar-placed-on-white-backgr-2F1J578.jpg"},
+      {"name":"Ragi Dosa","image":"https://tse3.mm.bing.net/th/id/OIP.LY_L_2wtWiFN2nUXcqrqMwHaHa?pid=Api&P=0&h=180"},
+      {"name":"Vegetable Upma","image":"https://tse3.mm.bing.net/th/id/OIP.Ub0X-uIUVXoBO8_MGyhsnQHaF0?pid=Api&P=0&h=180"},
+      {"name":"Oats Porridge","image":"https://www.thespruceeats.com/thmb/X-aRbXpy0R-rD45bjjZaSY9Nw2k=/3000x2001/filters:fill(auto,1)/caribbean-oats-porridge-2137796-hero-01-75b0d5015e3b49779e12aa1c0a1755fc.jpg"}
+    ],
+    "avoidBreakfast":[
+      {"name":"Salted Bread Butter","image":" https://tse1.mm.bing.net/th/id/OIP.V_FVb9HkfbpSnT_DQCRsqgHaEJ?pid=Api&P=0&h=180"},
+      {"name":"Instant Noodles","image":"https://net.kidzsearch.com/wp-content/uploads/2023/07/cup-noodles-1024x1024.jpg"},
+      {"name":"Processed Sausage","image":"https://tse1.mm.bing.net/th/id/OIP.OCIMrf0kOadPKqC9n3Vu_gHaD6?pid=Api&P=0&h=180"},
+      {"name":"Salted Biscuits","image":"https://tse3.mm.bing.net/th/id/OIP.JR4C3jVoRPM6WLmnlH0ehAAAAA?pid=Api&P=0&h=180"}
+    ],
+
+    "lunch":[
+      {"name":"White Rice with Vegetable Curry","image":"https://tse3.mm.bing.net/th/id/OIP.hDePsES2v4YRyiG2VSwMMAHaFX?pid=Api&P=0&h=180"},
+      {"name":"Vegetable Sambar Meals","image":"https://tse3.mm.bing.net/th/id/OIP.sA3Ek4bTl_AwQ0ViQD9RPAHaE7?pid=Api&P=0&h=180"},
+      {"name":"Boiled Chicken","image":"https://tse2.mm.bing.net/th/id/OIP.77Ul_yrd02-lb_xeyM0KrAHaLH?pid=Api&P=0&h=180"},
+      {"name":"Steamed Fish","image":"https://tse4.mm.bing.net/th/id/OIP.syBOjAq751UkfzsaaDdcPQHaHa?pid=Api&P=0&h=180"}
+    ],
+    "avoidLunch":[
+      {"name":"Pickle Rice","image":"https://tse3.mm.bing.net/th/id/OIP.95cvtXKOasv0CjsA2kc5RwHaHa?pid=Api&P=0&h=180"},
+      {"name":"Mutton Biryani","image":"https://tse3.mm.bing.net/th/id/OIP.uTBYGUmws-MDoYlX-BstNgHaF7?pid=Api&P=0&h=180"},
+      {"name":"Fried Chicken","image":"https://www.thecountrycook.net/wp-content/uploads/2021/02/thumbnail-Southern-Fried-Chicken-scaled.jpg"},
+      {"name":"Fast Food Meal","image":"https://www.mashed.com/img/gallery/the-best-new-fast-food-menu-items-weve-tried-in-2023-so-far/l-intro-1682446897.jpg"}
+    ],
+
+    "eveningSnacks":[
+      {"name":"Apple","image":"https://tse1.mm.bing.net/th/id/OIP.bo4RGRiTp4I_kJ3zFXAB6AHaFl?pid=Api&P=0&h=180"},
+      {"name":"Roasted Peanuts","image":"https://tse1.mm.bing.net/th/id/OIP._H2my-N9xlEiN3GP7jV0fAHaEI?pid=Api&P=0&h=180"},
+      {"name":"Cucumber Salad","image":"https://i2.wp.com/www.downshiftology.com/wp-content/uploads/2019/05/Cucumber-Salad-main-1.jpg"},
+      {"name":"Buttermilk","image":"https://www.hindustantimes.com/ht-img/img/2023/03/02/1600x900/buttermilk_1677753733536_1677753741755_1677753741755.jpg"}
+    ],
+    "avoidEveningSnacks":[
+      {"name":"Chips","image":"https://tse1.mm.bing.net/th/id/OIP.BfZR4d_gGUrw9vuaqeufQAHaEK?pid=Api&P=0&h=180"},
+        {"name":"Salt Popcorn","image":"https://tse4.mm.bing.net/th/id/OIP.DE6v2e_eVNOClxJoRD_DxAHaE8?pid=Api&P=0&h=180"},
+        {"name":"Chocolate","image":"https://tse3.mm.bing.net/th/id/OIP._-MHGCOiikjjNY_NjDE2agHaHa?pid=Api&P=0&h=180"},
+        {"name":"Soft Drink","image":"https://tse2.mm.bing.net/th/id/OIP.YiiK7RUieXPxvy0kyCczFQHaEW?pid=Api&P=0&h=180"}
+      ],
+
+    "dinner":[
+      {"name":"Vegetable Idli","image":"https://hungryforever.net/wp-content/uploads/2016/11/Featured-image-vegetable-idli.jpg"},
+      {"name":"Wheat Chapathi","image":"https://tse2.mm.bing.net/th/id/OIP.611wYSO9WnswlfpJuOATfgHaE7?pid=Api&P=0&h=180"},
+      {"name":"Vegetable Dosa","image":"https://purendesi.in/wp-content/uploads/2024/06/Cheese-Dosa-recipe.jpg"},
+      {"name":"Egg Omelette","image":"https://i.ytimg.com/vi/3ViwfGCDzRQ/maxresdefault.jpg"}
+    ],
+    "avoidDinner":[
+      {"name":"Parotta","image":""},
+      {"name":"Pizza","image":"https://upload.wikimedia.org/wikipedia/commons/d/d3/Supreme_pizza.jpg"},
+      {"name":"Burger","image":"https://upload.wikimedia.org/wikipedia/commons/4/4f/Hamburger.jpg"},
+      {"name":"Fried Rice","image":"https://upload.wikimedia.org/wikipedia/commons/0/00/Fried_rice.jpg"}
+    ]
+  },
+
+  "stage2": {
+  
+    "breakfast":[
+      {"name":"Idli","image":"https://c8.alamy.com/comp/2F1J578/idly-or-idli-south-indian-main-breakfast-item-which-is-beautifully-arranged-in-aaqua-colour-plates-with-a-small-bowl-of-sambar-placed-on-white-backgr-2F1J578.jpg"},
+      {"name":"Ragi Dosa","image":"https://tse3.mm.bing.net/th/id/OIP.LY_L_2wtWiFN2nUXcqrqMwHaHa?pid=Api&P=0&h=180"},
+      {"name":"Vegetable Upma","image":"https://tse3.mm.bing.net/th/id/OIP.Ub0X-uIUVXoBO8_MGyhsnQHaF0?pid=Api&P=0&h=180"},
+      {"name":"Egg Dosa","image":"https://tse4.mm.bing.net/th/id/OIP.1ZbVxXsOBDKmHtsy9FgUYgHaEK?pid=Api&P=0&h=180"}
+    ],
+    "avoidBreakfast":[
+      {"name":"Salted Bread Butter","image":" https://tse1.mm.bing.net/th/id/OIP.V_FVb9HkfbpSnT_DQCRsqgHaEJ?pid=Api&P=0&h=180"},
+      {"name":"Instant Noodles","image":"https://net.kidzsearch.com/wp-content/uploads/2023/07/cup-noodles-1024x1024.jpg"},
+      {"name":"Processed Sausage","image":"https://tse1.mm.bing.net/th/id/OIP.OCIMrf0kOadPKqC9n3Vu_gHaD6?pid=Api&P=0&h=180"},
+      {"name":"Salted Biscuits","image":"https://tse3.mm.bing.net/th/id/OIP.JR4C3jVoRPM6WLmnlH0ehAAAAA?pid=Api&P=0&h=180"}
+    ],
+
+    "lunch":[
+      {"name":"Brown Rice Meals","image":"https://tse3.mm.bing.net/th/id/OIP.0oFFs9dq5iquKi4_EC4flAHaHa?pid=Api&P=0&h=180"},
+      {"name":"Vegetable Sambar","image":"https://dww3ueizok6z0.cloudfront.net/food/banner/15370-1e372710471626a922463a1ecaac7f0505bb134b"},
+      {"name":"Fish Curry","image":"https://tse2.mm.bing.net/th/id/OIP.Y-OWIhDJk5FmLnbSPKpYqgHaE8?pid=Api&P=0&h=180"},
+      {"name":"Chicken Pepper Fry","image":"https://tse3.mm.bing.net/th/id/OIP.oech5X4VyVJkuPOmLrwbzgHaE7?pid=Api&P=0&h=180"}
+    ],
+    "avoidLunch":[
+      {"name":"Pickle Meals","image":"https://images.saymedia-content.com/.image/t_share/MTczOTc3OTAxMDY5MjQ4Mzc5/andhra-mango-pickle-recipe-in-hindi-avakaya-pachadi-mango-pickle-recipe-south-indian-style.jpg"},
+      {"name":"Biryani","image":"https://www.apnachef.com/wp-content/uploads/2023/12/chicken-biryani-50-people-wide.jpg"},
+      {"name":"Fried Chicken","image":"https://tse2.mm.bing.net/th/id/OIP.AwujpAuooIkxJxlqJXTogAHaE8?pid=Api&P=0&h=180"},
+      {"name":"Fast Food Combo","image":"https://img.freepik.com/premium-photo/fast-food-combo-platter_729149-3348.jpg?w=2000"}
+    ],
+"eveningSnacks":[
+        {"name":"Apple","image":"https://cdn.pixabay.com/photo/2025/02/07/14/22/apples-9390176_1280.jpg "},
+        {"name":"Walnuts","image":"https://tse4.mm.bing.net/th/id/OIP.qdgdwew5FYNKgaP_4EbKEgHaE8?pid=Api&P=0&h=180"},
+        {"name":"Roasted Channa","image":"https://tse2.mm.bing.net/th/id/OIP.pyu-7PaLDOSzQsZSTrQE_QHaFj?pid=Api&P=0&h=180"},
+        {"name":"Green Tea","image":"https://tse1.mm.bing.net/th/id/OIP.cpPzy88fMBgjzq0o2QDm4QHaE9?pid=Api&P=0&h=180"}
+      ],
+   "avoidEveningSnacks":[
+        {"name":"Chips","image":"https://tse1.mm.bing.net/th/id/OIP.BfZR4d_gGUrw9vuaqeufQAHaEK?pid=Api&P=0&h=180"},
+        {"name":"Salt Popcorn","image":"https://tse4.mm.bing.net/th/id/OIP.DE6v2e_eVNOClxJoRD_DxAHaE8?pid=Api&P=0&h=180"},
+        {"name":"Chocolate","image":"https://tse3.mm.bing.net/th/id/OIP._-MHGCOiikjjNY_NjDE2agHaHa?pid=Api&P=0&h=180"},
+        {"name":"Soft Drink","image":"https://tse2.mm.bing.net/th/id/OIP.YiiK7RUieXPxvy0kyCczFQHaEW?pid=Api&P=0&h=180"}
+      ],
+
+
+    "dinner":[
+      {"name":"Vegetable Chapathi","image":"https://www.indianhealthyrecipes.com/wp-content/uploads/2019/10/veg-roll-frankie-500x375.jpg"},
+      {"name":"Ragi Roti","image":"https://tse4.mm.bing.net/th/id/OIP.kkYULz8yznFhgbsvGT2DTQHaE8?pid=Api&P=0&h=180"},
+      {"name":"Vegetable Idiyappam","image":"https://i.ytimg.com/vi/5E3EcXbPkcI/maxresdefault.jpg"},
+      {"name":"Idli","image":"https://as2.ftcdn.net/v2/jpg/04/26/94/99/1000_F_426949957_iFC4zrETHm1lFMiLpsVXeAhFQe6vCNAk.jpg"}
+    ],
+    "avoidDinner":[
+      {"name":"Parotta","image":""},
+      {"name":"Pizza","image":"https://upload.wikimedia.org/wikipedia/commons/d/d3/Supreme_pizza.jpg"},
+      {"name":"Burger","image":"https://upload.wikimedia.org/wikipedia/commons/4/4f/Hamburger.jpg"},
+      {"name":"Fried Rice","image":"https://upload.wikimedia.org/wikipedia/commons/0/00/Fried_rice.jpg"}
+    ]
+  },
+
+  "stage3": {
+    "breakfast":[
+      {"name":"Oats Porridge","image":"https://i.ytimg.com/vi/3dyy1SyKwCE/maxresdefault.jpg"},
+      {"name":"Fruit Salad","image":"https://tse4.mm.bing.net/th/id/OIP.kq4MxCqN4peY8KzUu4AmdgHaE8?pid=Api&P=0&h=180"},
+      {"name":"Ragi Kanji","image":"https://tse2.mm.bing.net/th/id/OIP.9Q0BIu7omtEsfm1VZ-5XdwHaEE?pid=Api&P=0&h=180"},
+      {"name":"Vegetable Idli","image":"https://hungryforever.net/wp-content/uploads/2016/11/Featured-image-vegetable-idli.jpg"}
+    ],
+    "avoidBreakfast":[
+      {"name":"Salted Bread Butter","image":" https://tse1.mm.bing.net/th/id/OIP.V_FVb9HkfbpSnT_DQCRsqgHaEJ?pid=Api&P=0&h=180"},
+      {"name":"Instant Noodles","image":"https://net.kidzsearch.com/wp-content/uploads/2023/07/cup-noodles-1024x1024.jpg"},
+      {"name":"Processed Sausage","image":"https://tse1.mm.bing.net/th/id/OIP.OCIMrf0kOadPKqC9n3Vu_gHaD6?pid=Api&P=0&h=180"},
+      {"name":"Salted Biscuits","image":"https://tse3.mm.bing.net/th/id/OIP.JR4C3jVoRPM6WLmnlH0ehAAAAA?pid=Api&P=0&h=180"}
+    ],
+
+    "lunch":[
+        {"name":"Vegetable Soup","image":"https://tse1.mm.bing.net/th/id/OIP.WWrXjW_5Q8sCWewPEiF9QwHaHa?pid=Api&P=0&h=180"},
+        {"name":"Grilled Chicken Salad","image":"https://tse4.mm.bing.net/th/id/OIP.z7PlrPyEQ1x8Dw7VuNDhDgHaHa?pid=Api&P=0&h=180"},
+        {"name":"Steamed Fish","image":"https://tse1.mm.bing.net/th/id/OIP.xirelQrWhdfksA1tcAZVKAHaHa?pid=Api&P=0&h=180"},
+        {"name":"Dal Soup","image":"https://tse4.mm.bing.net/th/id/OIP.q0PD2-uBTYFh3CMZIqCz-wHaFR?pid=Api&P=0&h=180"}
+      ],
+    "avoidLunch":[
+        {"name":"Biryani","image":"https://www.apnachef.com/wp-content/uploads/2023/12/chicken-biryani-50-people-wide.jpg"},
+        {"name":"Pickle Meals","image":"https://images.saymedia-content.com/.image/t_share/MTczOTc3OTAxMDY5MjQ4Mzc5/andhra-mango-pickle-recipe-in-hindi-avakaya-pachadi-mango-pickle-recipe-south-indian-style.jpg"},
+        {"name":"Fried Chicken","image":"https://tse4.mm.bing.net/th/id/OIP.5-r6faWy8VDKEX_1aXxsAgHaFA?pid=Api&P=0&h=180"},
+        {"name":"Fast Food Meal","image":"https://tse1.mm.bing.net/th/id/OIP.WuBSGevgpau1QSBiptGElQHaE7?pid=Api&P=0&h=180"}
+      ],
+
+    "eveningSnacks":[
+        {"name":"Cucumber Salad","image":"https://tse4.mm.bing.net/th/id/OIP.2qdokbHCjVeTI0t2KzgL0wHaE8?pid=Api&P=0&h=180"},
+        {"name":"Green Tea","image":"https://tse4.mm.bing.net/th/id/OIP.pGY93E2WTgIR9d4aUbEdXwHaE8?pid=Api&P=0&h=180"},
+        {"name":"Roasted Channa","image":"https://images.healthshots.com/healthshots/en/uploads/2022/09/19165004/roasted-chana.jpg"},
+        {"name":"Buttermilk","image":"https://tse4.mm.bing.net/th/id/OIP.SO-52yDXGYfGPMUT5VDXNgHaEK?pid=Api&P=0&h=180"}
+      ],
+   "avoidEveningSnacks":[
+        {"name":"Chips","image":"https://tse1.mm.bing.net/th/id/OIP.BfZR4d_gGUrw9vuaqeufQAHaEK?pid=Api&P=0&h=180"},
+        {"name":"Salt Popcorn","image":"https://tse4.mm.bing.net/th/id/OIP.DE6v2e_eVNOClxJoRD_DxAHaE8?pid=Api&P=0&h=180"},
+        {"name":"Chocolate","image":"https://tse3.mm.bing.net/th/id/OIP._-MHGCOiikjjNY_NjDE2agHaHa?pid=Api&P=0&h=180"},
+        {"name":"Soft Drink","image":"https://tse2.mm.bing.net/th/id/OIP.YiiK7RUieXPxvy0kyCczFQHaEW?pid=Api&P=0&h=180"}
+      ],
+ "dinner":[
+        {"name":"Vegetable Dosa","image":"https://tse1.mm.bing.net/th/id/OIP.tlOMka8C5A7eYsHO6W-rcQHaE8?pid=Api&P=0&h=180"},
+        {"name":"Ragi Roti","image":"https://vaya.in/recipes/wp-content/uploads/2018/03/Ragi-roti.jpg"},
+        {"name":"Vegetable Idli","image":"https://hungryforever.net/wp-content/uploads/2016/11/Featured-image-vegetable-idli.jpg"},
+        {"name":"Egg Omelette","image":"https://i.ytimg.com/vi/3ViwfGCDzRQ/maxresdefault.jpg"}
+      ],
+     "avoidDinner":[
+        {"name":"Parotta","image":"https://tse4.mm.bing.net/th/id/OIP.gQ1nTCYUSSf7AtrnUoztcAHaFj?pid=Api&P=0&h=180"},
+        {"name":"Pizza","image":"https://tse3.mm.bing.net/th/id/OIP.T03aJagv5g4JwoG0Di4gFwHaEb?pid=Api&P=0&h=180"},
+        {"name":"Burger","image":"https://tse2.mm.bing.net/th/id/OIP.1gT04fpAZekXhTCAbXQrzwHaHa?pid=Api&P=0&h=180"},
+        {"name":"Fried Rice","image":"https://tse3.mm.bing.net/th/id/OIP.fV68xzkH66ZxND2SA2N2xwHaHa?pid=Api&P=0&h=180"}
+      ]
+  }
+  },
+
+  "heartFoods": {
+  "stage1": {
+    "breakfast":[
+      {"name":"Avocado Toast","image":"https://tse3.mm.bing.net/th/id/OIP.jHxxGFVob85kxaJxXz3wKgHaLH?pid=Api&P=0&h=180"},
+      {"name":"Quinoa Vegetable Bowl","image":"https://tse1.mm.bing.net/th/id/OIP.9B49weXIwbrjiYpi3KydIgHaHa?pid=Api&P=0&h=180"},
+      {"name":"Banana Oat Smoothie","image":"https://tse2.mm.bing.net/th/id/OIP.fgUgn2PoIjEsG9OxQUoXbAHaI9?pid=Api&P=0&h=180"},
+      {"name":"Whole Wheat Veg Sandwich","image":"https://tse4.mm.bing.net/th/id/OIP.cyGCqifBeIqbWHRLLGRvfAHaE7?pid=Api&P=0&h=180"}
+    ],
+    "avoidBreakfast":[
+      {"name":"Butter Croissant","image":"https://tse1.mm.bing.net/th/id/OIP.BRp_dBOJ5rskLnEFaNZECQHaHa?pid=Api&P=0&h=180"},
+      {"name":"Sugary Pancakes","image":"https://tse1.mm.bing.net/th/id/OIP.Azz3shGq8EpJ6vq7S3ui1AHaHa?pid=Api&P=0&h=180"},
+      {"name":"Cream Biscuits","image":"https://tse1.mm.bing.net/th/id/OIP.jcBPySgn98uZzbjEfw-4kgHaFj?pid=Api&P=0&h=180"},
+      {"name":"Chocolate Donut","image":"https://tse4.mm.bing.net/th/id/OIP.SQIicSkz8_C3NLoZiwnBkQHaHa?pid=Api&P=0&h=180"}
+    ],
+
+    "lunch":[
+      {"name":"Grilled Salmon","image":"https://i.pinimg.com/originals/71/8c/45/718c454a1a7f88110aa328cb90f7a2c2.jpg"},
+      {"name":"Quinoa Veg Salad","image":"https://beyondfrosting.com/wp-content/uploads/2022/04/Cold-Qouina-Vegetable-Salad-8213-2-700x700.jpg"},
+      {"name":"Lentil Millet Bowl","image":"https://www.awesomecuisine.com/wp-content/uploads/2024/04/Bajra-Khichdi.jpg"},
+      {"name":"Vegetable Stir Fry","image":"https://tse4.mm.bing.net/th/id/OIP._dpP6W5MUeTHtp6wXaabYAHaHa?pid=Api&P=0&h=180"}
+    ],
+    "avoidLunch":[
+      {"name":"Cheese Pizza","image":"https://tse3.mm.bing.net/th/id/OIP.qeSsyiN68LFPHJppflo3nwHaEK?pid=Api&P=0&h=180"},
+      {"name":"Fried Chicken Wings","image":"https://hips.hearstapps.com/vidthumb/images/delish-fried-chicken-wings-seo-1new-1540589238.jpg?crop=0.798xw:0.709xh;0.0513xw,0.142xh&resize=1200:*"},
+      {"name":"Creamy Pasta","image":"https://tse2.mm.bing.net/th/id/OIP.z4ch4D3D4eHoTFTBQe1tSwHaHa?pid=Api&P=0&h=180"},
+      {"name":"Bacon Burger","image":"https://tse4.mm.bing.net/th/id/OIP.378f7vQWWjHgT-nOQDjo_QHaF_?pid=Api&P=0&h=180"}
+    ],
+
+    "eveningSnacks":[
+      {"name":"Pistachios","image":"https://tse2.mm.bing.net/th/id/OIP.Jt-wf2HyqJoAAVBw9c-pwgHaHa?pid=Api&P=0&h=180"},
+      {"name":"Pumpkin Seeds","image":"https://tse3.mm.bing.net/th/id/OIP.GXgLIJ0kLdkN0sooC04TEQHaEK?pid=Api&P=0&h=180"},
+      {"name":"Berry Yogurt","image":"https://i.pinimg.com/originals/a2/0c/43/a20c43a837c70ee884292d646d8685f6.jpg"},
+      {"name":"Carrot Hummus Snack","image":"https://tse4.mm.bing.net/th/id/OIP.Jsv9qU0qsmsZJWASZBTrqwHaHa?pid=Api&P=0&h=180"}
+    ],
+    "avoidEveningSnacks":[
+      {"name":"French Fries","image":"https://tse2.mm.bing.net/th/id/OIP.f1R8kpo61Jk2qWFj3ruS3wHaEK?pid=Api&P=0&h=180"},
+      {"name":"Chocolate Bar","image":"https://tse3.mm.bing.net/th/id/OIP.rhMaSOkeUV-oyeeg_RnSvwHaEJ?pid=Api&P=0&h=180"},
+      {"name":"Potato Chips","image":"https://tse2.mm.bing.net/th/id/OIP.OkbdUbFG-2uX7vNeaKa0mQHaE8?pid=Api&P=0&h=180"},
+      {"name":"Sugary Soda","image":"https://tse2.mm.bing.net/th/id/OIP.VoycGxnlnTOok6mDME92WAHaEt?pid=Api&P=0&h=180"}
+    ],
+
+    "dinner":[
+      {"name":"Grilled Tofu Veg Plate","image":"https://www.crowdedkitchen.com/wp-content/uploads/2020/08/mediterranean-grilled-tofu.jpg"},
+      {"name":"Millet Khichdi","image":"https://tse2.mm.bing.net/th/id/OIP.iZq3IEJSpRVvU0klAQA0SgHaHa?pid=Api&P=0&h=180"},
+      {"name":"Vegetable Soup Meal","image":"https://tse1.mm.bing.net/th/id/OIP.hmOwgLX6Jh7OgiS0hFh59QHaHa?pid=Api&P=0&h=180"},
+      {"name":"Steamed Fish Salad","image":"https://tse1.mm.bing.net/th/id/OIP.9IKB8rRW8NuPSMpxuEuj_gHaE8?pid=Api&P=0&h=180"}
+    ],
+    "avoidDinner":[
+      {"name":"Fried Rice","image":"https://tse1.mm.bing.net/th/id/OIP.gYvQtGdnnQpoYzZCSV2T6AHaHa?pid=Api&P=0&h=180"},
+      {"name":"Parotta","image":"https://pbs.twimg.com/media/D_viUXlUEAEbfiG.jpg:large"},
+      {"name":"Cheese Burger","image":"https://tse1.mm.bing.net/th/id/OIP.3QyzsiXG-jlOCfsWR4i-LQHaHa?pid=Api&P=0&h=180"},
+      {"name":"Deep Fried Noodles","image":"https://tse3.mm.bing.net/th/id/OIP.BJVyC-oZZ2vsn7iZfHpLXAHaHa?pid=Api&P=0&h=180"}
+    ]
+  },
+
+  "stage2": {
+    "breakfast":[
+      {"name":"Muesli with Milk","image":"https://tse4.mm.bing.net/th/id/OIP.8ru21IfUooosEzPKDGW1UgHaER?pid=Api&P=0&h=180"},
+      {"name":"Fruit Yogurt Bowl","image":"http://www.thekitchenwhisperer.net/wp-content/uploads/2016/07/Berry-Grape-Power-Yogurt-Bowls2-1200x1200.jpg"},
+      {"name":"Vegetable Omelette","image":"https://tse2.mm.bing.net/th/id/OIP.smJdALq5kPb0wh9vOC57FgHaE8?pid=Api&P=0&h=180"},
+      {"name":"Whole Grain Toast","image":"https://tse3.mm.bing.net/th/id/OIP.qrhVwCQUCehFXxwag7o6tgHaE7?pid=Api&P=0&h=180"}
+    ],
+    "avoidBreakfast":[
+      {"name":"Butter Toast","image":"https://cdn.shopify.com/s/files/1/0265/2435/2587/files/recipe-mv_pc_2x_fb731355-ffa7-4a4e-af4f-4df9861ceec2.jpg?v=1585180488"},
+      {"name":"Chocolate Pancake","image":"https://tse1.mm.bing.net/th/id/OIP.LjDr-yKx765P3t7KVM-VEQHaHa?pid=Api&P=0&h=180"},
+      {"name":"Cream Cake","image":"https://cdn.grofers.com/assets/search/usecase/banner/fresh_cream_cake_01.png"},
+      {"name":"Donut","image":"https://tse3.mm.bing.net/th/id/OIP.qqlZEDIXhw3RbbVBmj9QawHaD4?pid=Api&P=0&h=180"}
+    ],
+
+    "lunch":[
+      {"name":"Vegetable Brown Rice","image":"https://tse1.mm.bing.net/th/id/OIP.OeeVtpLCNGxfyqYbMG5oXwHaEK?pid=Api&P=0&h=180"},
+      {"name":"Grilled Chicken Salad","image":"https://tse4.mm.bing.net/th/id/OIP.1nZ0w2eKPNmVhc8mh70FEwHaKc?pid=Api&P=0&h=180"},
+      {"name":"Tuna Salad","image":"https://tse3.mm.bing.net/th/id/OIP.3klsn-EgmXzCnAYk33GrMwHaHa?pid=Api&P=0&h=180"},
+      {"name":"Vegetable Pasta","image":"https://tse3.mm.bing.net/th/id/OIP.KPWIN3KshEJBfP1RQ_3WgAHaHa?pid=Api&P=0&h=180"}
+    ],
+    "avoidLunch":[
+      {"name":"Biryani","image":"https://www.apnachef.com/wp-content/uploads/2023/12/chicken-biryani-50-people-wide.jpg"},
+      {"name":"Burger Meal","image":"https://tse4.mm.bing.net/th/id/OIP.8Qqps-glPCx4ehe0xtNvmgHaFj?pid=Api&P=0&h=180"},
+      {"name":"Fried Fish","image":"https://tse4.mm.bing.net/th/id/OIP.Kn4wigV0swo8pDzYeMDAvwHaFH?pid=Api&P=0&h=180"},
+      {"name":"Fast Food Combo","image":"https://tse3.mm.bing.net/th/id/OIP.UYZsDZcbP96pBOozoKS7XAHaEJ?pid=Api&P=0&h=180"}
+    ],
+
+    "eveningSnacks":[
+      {"name":"Apple Slices","image":"https://tse1.mm.bing.net/th/id/OIP.2ULLZe6woQdWqvi7C6uC1AHaE8?pid=Api&P=0&h=180"},
+      {"name":"Almond Mix","image":"https://tse4.mm.bing.net/th/id/OIP.nddYB7Ncx7qXBNdbBRzcQwHaE7?pid=Api&P=0&h=180"},
+      {"name":"Roasted Chickpeas","image":"https://tse2.mm.bing.net/th/id/OIP.VEGnn5on7FAGJUGb53jgHQHaLo?pid=Api&P=0&h=180"},
+      {"name":"Green Tea","image":"https://upload.wikimedia.org/wikipedia/commons/3/3a/Green_tea.jpg"}
+    ],
+    "avoidEveningSnacks":[
+      {"name":"Chips","image":"https://tse1.mm.bing.net/th/id/OIP.BfZR4d_gGUrw9vuaqeufQAHaEK?pid=Api&P=0&h=180"},
+      {"name":"Chocolate","image":"https://tse3.mm.bing.net/th/id/OIP._-MHGCOiikjjNY_NjDE2agHaHa?pid=Api&P=0&h=180"},
+      {"name":"Sweet Cookies","image":"https://tse1.mm.bing.net/th/id/OIP.0v6gNGdjLxAEB9sDHT6aqAHaEK?pid=Api&P=0&h=180"},
+      {"name":"Soft Drink","image":"https://thumbs.dreamstime.com/b/products-popular-global-soft-drink-brands-poznan-pol-oct-344374876.jpg"}
+    ],
+
+    "dinner":[
+      {"name":"Vegetable Soup","image":"https://tse3.mm.bing.net/th/id/OIP.Gln-S4Ddvy4yCV3U9BhVvAHaHa?pid=Api&P=0&h=180"},
+      {"name":"Grilled Fish Plate","image":"https://thumbs.dreamstime.com/z/grilled-fish-roasted-potatoes-vegetables-plate-90460443.jpg"},
+      {"name":"Whole Wheat Pasta","image":"https://images.services.kitchenstories.io/WOfX43NxA2IAzoZjFhpL0Y2bbRQ=/3840x0/filters:quality(85)/images.kitchenstories.io/recipeImages/08_01_CreamyWholeWheatPastaChicken_4x3.jpg"},
+      {"name":"Steamed Vegetable Bowl","image":"https://tse1.mm.bing.net/th/id/OIP.LbVY5eEXJimqknAQ2xojwAHaEO?pid=Api&P=0&h=180"}
+    ],
+    "avoidDinner":[
+      {"name":"Pizza","image":"https://wallpapers.com/images/hd/pizza-pictures-bdwo87aqbqoaj5sj.jpg"},
+      {"name":"Burger","image":"https://tse2.mm.bing.net/th/id/OIP.8i-Nm_K8jwwuPdi3VSMHRwHaHa?pid=Api&P=0&h=180"},
+      {"name":"Fried Rice","image":"https://tse3.mm.bing.net/th/id/OIP.ZLuyspBtkZbDRqnSxhFbIAHaHa?pid=Api&P=0&h=180"},
+      {"name":"Noodles","image":"https://tse2.mm.bing.net/th/id/OIP.nxxVYd3tjnQVomh8PBHVegHaHa?pid=Api&P=0&h=180"}
+    ]
+  },
+
+  "stage3": {
+    "breakfast":[
+      {"name":"Oatmeal with Berries","image":"https://tse2.mm.bing.net/th/id/OIP.YlbDZV2_c_wQbwPJLmZEjwHaEK?pid=Api&P=0&h=180"},
+      {"name":"Spinach Smoothie","image":"https://recipes.timesofindia.com/thumb/53669748.cms?imgsize=143192&width=800&height=800"},
+      {"name":"Chia Seed Pudding","image":"https://tse2.mm.bing.net/th/id/OIP.GU2Q_Bs016Cjsscpr_tsOQHaFl?pid=Api&P=0&h=180"},
+      {"name":"Fruit Salad Bowl","image":"https://tse4.mm.bing.net/th/id/OIP.fRqxmCthlUBFsTzgIAIczAHaHa?pid=Api&P=0&h=180"}
+    ],
+    "avoidBreakfast":[
+      {"name":"Butter Croissant","image":"https://tse1.mm.bing.net/th/id/OIP.BRp_dBOJ5rskLnEFaNZECQHaHa?pid=Api&P=0&h=180"},
+      {"name":"Sugary Cereals","image":"https://tse1.mm.bing.net/th/id/OIP.mHRyZFrRS-xurXWhfoIJiwHaEx?pid=Api&P=0&h=180"},
+      {"name":"Chocolate Donut","image":"https://www.mybakingaddiction.com/wp-content/uploads/2014/09/sprinkle-topped-chocolate-donuts-hero.jpg"},
+      {"name":"Cream Cake","image":"https://cdn.grofers.com/assets/search/usecase/banner/fresh_cream_cake_01.png"}
+    ],
+
+    "lunch":[
+      {"name":"Vegetable Soup","image":"https://tse1.mm.bing.net/th/id/OIP.ZejbwyEydWiRJe6w3YT9agHaHa?pid=Api&P=0&h=180"},
+      {"name":"Steamed Fish Plate","image":"https://tse1.mm.bing.net/th/id/OIP.Mqv3C-xfj96Gi5VYm_1OGwHaHa?pid=Api&P=0&h=180"},
+      {"name":"Quinoa Veg Bowl","image":"https://tse1.mm.bing.net/th/id/OIP.9B49weXIwbrjiYpi3KydIgHaHa?pid=Api&P=0&h=180"},
+      {"name":"Lentil Soup","image":"https://i.pinimg.com/originals/6f/57/21/6f572145269f4dc070aa849110ae18ff.jpg"}
+    ],
+    "avoidLunch":[
+      {"name":"Biryani","image":"https://www.apnachef.com/wp-content/uploads/2023/12/chicken-biryani-50-people-wide.jpg"},
+      {"name":"Fried Chicken","image":"https://dirtydishesmessykisses.com/wp-content/uploads/2024/11/chicken-fried-chicken-recipe-1732187525.jpg"},
+      {"name":"Burger","image":"http://shopsuki.ph/cdn/shop/collections/Classic_Burger_1024x.jpg?v=1644488722"},
+      {"name":"Pizza","image":"https://tse3.mm.bing.net/th/id/OIP.mOBP2JH7YtO2IvhAqeLu5AHaE8?pid=Api&P=0&h=180"}
+    ],
+
+    "eveningSnacks":[
+      {"name":"Walnuts","image":"https://tse4.mm.bing.net/th/id/OIP.hrgYdGRtvLjTi0sJKHQhYAHaJ3?pid=Api&P=0&h=180"},
+      {"name":"Flax Seeds Mix","image":"https://tse4.mm.bing.net/th/id/OIP.TmyV4Dx7xQuLbfTHJorsjQHaEU?pid=Api&P=0&h=180"},
+      {"name":"Green Tea","image":"https://cff2.earth.com/uploads/2022/07/29091859/Green-tea-scaled.jpg"},
+      {"name":"Cucumber Salad","image":"https://i2.wp.com/www.downshiftology.com/wp-content/uploads/2019/05/Cucumber-Salad-main-1.jpg"}
+    ],
+    "avoidEveningSnacks":[
+      {"name":"French Fries","image":"https://tse2.mm.bing.net/th/id/OIP.f1R8kpo61Jk2qWFj3ruS3wHaEK?pid=Api&P=0&h=180"},
+      {"name":"Potato Chips","image":"https://tse2.mm.bing.net/th/id/OIP.OkbdUbFG-2uX7vNeaKa0mQHaE8?pid=Api&P=0&h=180"},
+      {"name":"Chocolate","image":"https://tse4.mm.bing.net/th/id/OIP.FDwZdmSXxjPZ5dGRsXIT9QHaE8?pid=Api&P=0&h=180"},
+      {"name":"Soft Drink","image":"https://c8.alamy.com/comp/2HNNYBB/bottles-of-global-soft-drink-brands-2HNNYBB.jpg"}
+    ],
+
+    "dinner":[
+      {"name":"Steamed Vegetable Plate","image":"https://tse2.mm.bing.net/th/id/OIP.o_1s8zLw8gFqANW3mPeGGgHaFw?pid=Api&P=0&h=180"},
+      {"name":"Grilled Tofu","image":"https://tse1.mm.bing.net/th/id/OIP.JTrUPRK4HjkhekuILLGSzgHaHa?pid=Api&P=0&h=180"},
+      {"name":"Vegetable Soup","image":"http://cdn2.tmbi.com/TOH/Images/Photos/37/1200x1200/Summer-Vegetable-Soup_exps18529_HWS133216C07_11_2bC_RMS.jpg"},
+      {"name":"Quinoa Salad","image":"https://tse3.mm.bing.net/th/id/OIP.KJUEVUSLUNiCj-m3sszwcAHaHa?pid=Api&P=0&h=180"}
+    ],
+    "avoidDinner":[
+      {"name":"Burger","image":"http://shopsuki.ph/cdn/shop/collections/Classic_Burger_1024x.jpg?v=1644488722"},
+      {"name":"Pizza","image":"https://static.vecteezy.com/system/resources/previews/022/994/042/non_2x/the-pepperoni-pizza-and-a-piece-of-streched-cheese-pizza-with-ai-generated-free-photo.jpg"},
+      {"name":"Fried Rice","image":"https://www.wholesomeyum.com/wp-content/uploads/2023/02/wholesomeyum-Easy-Fried-Rice-Recipe-1.jpg"},
+      {"name":"Noodles","image":"https://tse2.mm.bing.net/th/id/OIP.nxxVYd3tjnQVomh8PBHVegHaHa?pid=Api&P=0&h=180"}
+    ]
+  }
+
+}
+}
+
+
+
